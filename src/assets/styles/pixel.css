@@ -1,0 +1,16 @@
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  font-family: 'Press Start 2P', monospace;
+}
+
+.pixel-border {
+  border: 4px solid #22c55e;
+  box-shadow: 4px 4px 0 #000;
+}
+
+.pixel-btn {
+  background: #22c55e;
+  padding: 12px 20px;
+  cursor: pointer;
+}
