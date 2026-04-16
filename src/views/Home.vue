@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="home-container">
     <Navbar />
     <HeroSection />
     <AboutSection />
@@ -28,3 +28,13 @@ export default {
   }
 }
 </script>
+
+<style scoped>
+.home-container {
+  min-height: 100vh;
+}
+
+.home-container > * + * {
+  margin-top: 2rem;
+}
+</style>

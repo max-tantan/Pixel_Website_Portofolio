@@ -20,6 +20,12 @@
 
     <!-- Optional: subtle floating pixels / particles -->
     <div class="pixel-particles"></div>
+    <div class="floating-sprites">
+      <div class="sprite sprite-1">⬛</div>
+      <div class="sprite sprite-2">⬜</div>
+      <div class="sprite sprite-3">🟦</div>
+      <div class="sprite sprite-4">🟩</div>
+    </div>
   </section>
 </template>
 
@@ -240,6 +246,50 @@ export default {
 @keyframes float-pixels {
   0%   { background-position: 0 0; }
   100% { background-position: 100px 100px; }
+}
+
+/* Floating Sprites */
+.floating-sprites {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.sprite {
+  position: absolute;
+  font-size: 24px;
+  opacity: 0.6;
+  animation: float-sprite 8s ease-in-out infinite;
+}
+
+.sprite-1 {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.sprite-2 {
+  top: 60%;
+  right: 15%;
+  animation-delay: 2s;
+}
+
+.sprite-3 {
+  top: 40%;
+  left: 70%;
+  animation-delay: 4s;
+}
+
+.sprite-4 {
+  top: 80%;
+  right: 5%;
+  animation-delay: 6s;
+}
+
+@keyframes float-sprite {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
 }
 
 /* Responsive */

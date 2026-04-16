@@ -13,4 +13,64 @@ body {
   background: #22c55e;
   padding: 12px 20px;
   cursor: pointer;
+  border: none;
+  font-family: 'Press Start 2P', monospace;
+  color: #000;
+  text-shadow: 1px 1px 0 #ffffff80;
+  box-shadow: 0 4px 0 #000;
+  transition: all 0.2s ease;
+}
+
+.pixel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #000;
+  background: #34d399;
+}
+
+.pixel-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 0 #000;
+}
+
+/* Additional Retro Elements */
+.scanlines {
+  position: relative;
+}
+
+.scanlines::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.1) 2px,
+    rgba(0,0,0,0.1) 4px
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.glitch {
+  position: relative;
+  animation: glitch 2s infinite;
+}
+
+@keyframes glitch {
+  0%, 100% { transform: translate(0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(-2px, -2px); }
+  60% { transform: translate(2px, 2px); }
+  80% { transform: translate(2px, -2px); }
+}
+
+.pixel-grid {
+  background-image:
+    linear-gradient(rgba(16, 185, 129, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 185, 129, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
 }

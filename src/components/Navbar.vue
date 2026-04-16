@@ -1,8 +1,6 @@
 <template>
   <nav class="navbar pixel-navbar">
-    <div class="logo">
       <span class="pixel-text">PIXEL BRAND</span>
-    </div>
 
     <ul class="menu">
       <li v-for="item in menuItems" :key="item">
@@ -66,6 +64,25 @@ export default {
   border-bottom: 5px solid #10b981;
   box-shadow: 0 6px 0 #00000080;
   z-index: 100;
+  overflow: hidden;
+}
+
+.pixel-navbar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.1) 2px,
+    rgba(0,0,0,0.1) 4px
+  );
+  pointer-events: none;
+  z-index: 1;
 }
 
 /* Logo */

@@ -11,7 +11,7 @@
       <div class="about-features">
         <div class="about-feature pixel-card">
           <div class="feature-icon-wrapper">
-            <img src="" alt="Feature 1" class="about-feature-icon">
+            <span class="feature-icon">⚙️</span>
           </div>
           <h3 class="about-feature-title">Creative Code</h3>
           <p class="about-feature-description">
@@ -21,7 +21,7 @@
 
         <div class="about-feature pixel-card">
           <div class="feature-icon-wrapper">
-            <img src="" alt="Feature 2" class="about-feature-icon">
+            <span class="feature-icon">🎨</span>
           </div>
           <h3 class="about-feature-title">Retro Soul</h3>
           <p class="about-feature-description">
@@ -31,7 +31,7 @@
 
         <div class="about-feature pixel-card">
           <div class="feature-icon-wrapper">
-            <img src="" alt="Feature 3" class="about-feature-icon">
+            <span class="feature-icon">🎮</span>
           </div>
           <h3 class="about-feature-title">Playful UX</h3>
           <p class="about-feature-description">
@@ -183,10 +183,9 @@ export default {
   image-rendering: pixelated;
 }
 
-.about-feature-icon {
-  width: 48px;
-  height: 48px;
-  image-rendering: pixelated;
+.feature-icon {
+  font-size: 40px;
+  filter: drop-shadow(2px 2px 0 #000);
 }
 
 .about-feature-title {
